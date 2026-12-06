@@ -47,7 +47,7 @@ func _physics_process(delta: float):
 			speed = 250
 			jump_force = 399.99987
 			gratiy = 10
-			$Camera2D/Sprite2D/AnimationPlayer.play("readyer cranked")
+			$Camera2D/indicator/AnimationPlayer.play("readyer cranked")
 			await get_tree().create_timer(1.0).timeout
 	
 	if is_cranked:
@@ -56,7 +56,7 @@ func _physics_process(delta: float):
 			speed = 150
 			jump_force = 200
 			gratiy = 5
-			$Camera2D/Sprite2D/AnimationPlayer.play("uncranked")
+			$Camera2D/indicator/AnimationPlayer.play("uncranked")
 			await get_tree().create_timer(1.0).timeout
  	 #endregion
 	

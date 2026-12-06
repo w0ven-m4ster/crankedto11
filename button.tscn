@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://oboxhd848jot"]
+
+[ext_resource type="Script" uid="uid://byqgtag3d0dio" path="res://crankedto11/button.gd" id="1_fkpwy"]
+[ext_resource type="Texture2D" uid="uid://dmi05mrpbs3ys" path="res://crankedto11/icon.svg" id="1_g7xlt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
+size = Vector2(20, 10)
+
+[node name="button" type="Node2D" unique_id=512869536]
+script = ExtResource("1_fkpwy")
+
+[node name="buttonarea" type="Area2D" parent="." unique_id=842550683]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="buttonarea" unique_id=1737492125]
+shape = SubResource("RectangleShape2D_xr1gy")
+
+[node name="Sprite2D" type="Sprite2D" parent="buttonarea" unique_id=1596452272]
+scale = Vector2(0.15591387, 0.07817978)
+texture = ExtResource("1_g7xlt")
+
+[connection signal="body_entered" from="buttonarea" to="." method="_on_buttonarea_body_entered"]
