@@ -15,5 +15,6 @@ shape = SubResource("CircleShape2D_xr1gy")
 debug_color = Color(0.6598722, 0.51514983, 0, 0.41960785)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1149492283]
-scale = Vector2(34.5, 34.5)
+rotation = 0.7853982
+scale = Vector2(47.05815, 47.05815)
 texture = SubResource("PlaceholderTexture2D_xr1gy")
