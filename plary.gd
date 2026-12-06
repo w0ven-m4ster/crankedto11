@@ -1,0 +1,55 @@
+extends CharacterBody2D
+
+@export var gratiy = 5
+@export var speed : int = 150
+@export var jump_force = 200
+var is_cranked: bool = false
+var crank_time = 11
+
+func _physics_process(_delta: float):
+	 
+	print(crank_time)
+	
+	var direction := 0
+	
+	if Input.is_action_pressed("left"):
+		direction -= 1
+	
+	if Input.is_action_pressed("right"):
+		direction += 1
+	
+	velocity.x = direction * speed
+	
+	if !is_on_floor():
+		velocity.y += gratiy
+	elif Input.is_action_just_pressed("jump"):
+		velocity.y -= jump_force
+	
+	
+	#region cranking code
+	
+	if !is_cranked:
+		if Input.is_action_just_pressed("crank"):
+			is_cranked = true
+			speed = 250
+			jump_force = 399.99987
+			gratiy = 10
+			
+			$Camera2D/Sprite2D/AnimationPlayer.play("readyer cranked")
+			await get_tree().create_timer(1.0).timeout
+	
+	if is_cranked:
+		if Input.is_action_just_pressed("crank"):
+			is_cranked = false
+			speed = 150
+			jump_force = 200
+			gratiy = 5
+			$Camera2D/Sprite2D/AnimationPlayer.play("uncranked")
+			await get_tree().create_timer(1.0).timeout
+ 	 #endregion
+	
+	
+	if crank_time <= 0:
+		get_tree().reload_current_scene()
+	
+	move_and_slide()
