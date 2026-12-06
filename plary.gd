@@ -3,12 +3,25 @@ extends CharacterBody2D
 @export var gratiy = 5
 @export var speed : int = 150
 @export var jump_force = 200
+@export var crank_regen_speed : float = 1.0
 var is_cranked: bool = false
 var crank_time = 11
 
-func _physics_process(_delta: float):
+func _physics_process(delta: float):
 	 
 	print(crank_time)
+	
+	if is_cranked:
+		crank_time -= delta
+	
+	else:
+		crank_time += crank_regen_speed * delta
+	
+	crank_time = clampf(crank_time, 0.0, 11.0)
+	
+	if crank_time <= 0.0:
+		get_tree().reload_current_scene()
+		return
 	
 	var direction := 0
 	
@@ -34,7 +47,6 @@ func _physics_process(_delta: float):
 			speed = 250
 			jump_force = 399.99987
 			gratiy = 10
-			
 			$Camera2D/Sprite2D/AnimationPlayer.play("readyer cranked")
 			await get_tree().create_timer(1.0).timeout
 	
@@ -49,7 +61,5 @@ func _physics_process(_delta: float):
  	 #endregion
 	
 	
-	if crank_time <= 0:
-		get_tree().reload_current_scene()
 	
 	move_and_slide()
