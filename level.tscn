@@ -2,9 +2,62 @@
 
 [ext_resource type="Texture2D" uid="uid://dmi05mrpbs3ys" path="res://crankedto11/icon.svg" id="1_oc035"]
 [ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/player.tscn" id="2_mpej4"]
+[ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/dash_ready.png" id="3_mpej4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(609, 57)
+
+[sub_resource type="Animation" id="Animation_3hthc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_6icwo"]
+resource_name = "readyer cranked"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_4mgr8"]
+resource_name = "uncranked"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_egsm4"]
+_data = {
+&"RESET": SubResource("Animation_3hthc"),
+&"readyer cranked": SubResource("Animation_6icwo"),
+&"uncranked": SubResource("Animation_4mgr8")
+}
 
 [node name="level" type="Node2D" unique_id=209871834]
 
@@ -27,3 +80,13 @@ floor_max_angle = 0.101229094
 zoom = Vector2(1.5, 1.5)
 limit_enabled = false
 position_smoothing_speed = 15.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/Camera2D" unique_id=1789814686]
+position = Vector2(-340, -170)
+scale = Vector2(4.6875, 4.6875)
+texture = ExtResource("3_mpej4")
+hframes = 2
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/Camera2D/Sprite2D" unique_id=1373647380]
+libraries/ = SubResource("AnimationLibrary_egsm4")
