@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmi05mrpbs3ys"
-path="res://.godot/imported/icon.svg-063a0d3e424bfa139a711f6afe0ebd19.ctex"
+uid="uid://ohsna3haer68"
+path="res://.godot/imported/groundtemp.png-7df2038f8f972ef9126868c8d49878ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://crankedto11/icon.svg"
-dest_files=["res://.godot/imported/icon.svg-063a0d3e424bfa139a711f6afe0ebd19.ctex"]
+source_file="res://crankedto11/sprites/groundtemp.png"
+dest_files=["res://.godot/imported/groundtemp.png-7df2038f8f972ef9126868c8d49878ec.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

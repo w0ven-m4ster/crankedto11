@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cmvnbrdl7yxa3"]
 
-[ext_resource type="Script" uid="uid://c3qcui5c8p5vq" path="res://crankedto11/plary.gd" id="1_xwfep"]
+[ext_resource type="Script" uid="uid://c3qcui5c8p5vq" path="res://crankedto11/scipts/plary.gd" id="1_xwfep"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_xr1gy"]
 radius = 33.37664

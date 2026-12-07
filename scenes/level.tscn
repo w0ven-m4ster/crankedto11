@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cuyd8wtaig47m"]
 
-[ext_resource type="Texture2D" uid="uid://ohsna3haer68" path="res://crankedto11/groundtemp.png" id="1_mpej4"]
-[ext_resource type="PackedScene" uid="uid://okc7xrrj4jw" path="res://crankedto11/rack.tscn" id="2_6icwo"]
-[ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/player.tscn" id="2_mpej4"]
-[ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/dash_ready.png" id="3_mpej4"]
-[ext_resource type="PackedScene" uid="uid://oboxhd848jot" path="res://crankedto11/button.tscn" id="4_3hthc"]
+[ext_resource type="Texture2D" uid="uid://ohsna3haer68" path="res://crankedto11/sprites/groundtemp.png" id="1_mpej4"]
+[ext_resource type="PackedScene" uid="uid://okc7xrrj4jw" path="res://crankedto11/scenes/rack.tscn" id="2_6icwo"]
+[ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/scenes/player.tscn" id="2_mpej4"]
+[ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/sprites/dash_ready.png" id="3_mpej4"]
+[ext_resource type="PackedScene" uid="uid://oboxhd848jot" path="res://crankedto11/scenes/button.tscn" id="4_3hthc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(609, 57)
