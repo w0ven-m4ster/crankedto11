@@ -40,9 +40,16 @@ func _physics_process(delta: float):
 		velocity.x = direction * speed
 		
 		if !is_on_floor():
-			velocity.y += gratiy
+			if Input.is_action_pressed("glide"):
+				velocity.y += 2
+				if velocity.y < 0:
+					velocity.y = 0
+			else:
+				velocity.y += gratiy
 		elif Input.is_action_just_pressed("jump"):
-			velocity.y -= jump_force
+			velocity.y = -jump_force
+			
+			
 	
 	#endregion movement code
 	
