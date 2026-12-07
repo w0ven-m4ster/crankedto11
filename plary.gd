@@ -6,14 +6,45 @@ extends CharacterBody2D
 @export var crank_regen_speed : float = 1.0
 var is_cranked: bool = false
 var crank_time = 11
+var is_dead : bool = false
 
 func _physics_process(delta: float):
-	 
-	print(crank_time)
+	
+	
+	if Input.is_action_just_pressed("suicide"):
+		is_dead = true
+	
+	if !is_dead:
+	#region movement code
+		
+		var direction := 0
+		
+		if Input.is_action_pressed("left"):
+			direction -= 1
+		
+		if Input.is_action_pressed("right"):
+			direction += 1
+		
+		velocity.x = direction * speed
+		
+		if !is_on_floor():
+			velocity.y += gratiy
+		elif Input.is_action_just_pressed("jump"):
+			velocity.y -= jump_force
+	
+	#endregion movement code
+	
+	else:
+		if !is_on_floor():
+			velocity.y += gratiy
+			velocity.x = 0
+	
+	
+	#region cranking code
 	
 	if is_cranked:
 		crank_time -= delta
-	
+		
 	else:
 		crank_time += crank_regen_speed * delta
 	
@@ -23,23 +54,7 @@ func _physics_process(delta: float):
 		get_tree().reload_current_scene()
 		return
 	
-	var direction := 0
 	
-	if Input.is_action_pressed("left"):
-		direction -= 1
-	
-	if Input.is_action_pressed("right"):
-		direction += 1
-	
-	velocity.x = direction * speed
-	
-	if !is_on_floor():
-		velocity.y += gratiy
-	elif Input.is_action_just_pressed("jump"):
-		velocity.y -= jump_force
-	
-	
-	#region cranking code
 	
 	if !is_cranked:
 		if Input.is_action_just_pressed("crank"):
@@ -59,7 +74,6 @@ func _physics_process(delta: float):
 			$Camera2D/indicator/AnimationPlayer.play("uncranked")
 			await get_tree().create_timer(1.0).timeout
  	 #endregion
-	
 	
 	
 	move_and_slide()

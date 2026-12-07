@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cuyd8wtaig47m"]
 
 [ext_resource type="Texture2D" uid="uid://ohsna3haer68" path="res://crankedto11/groundtemp.png" id="1_mpej4"]
+[ext_resource type="PackedScene" uid="uid://okc7xrrj4jw" path="res://crankedto11/rack.tscn" id="2_6icwo"]
 [ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/player.tscn" id="2_mpej4"]
 [ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/dash_ready.png" id="3_mpej4"]
 [ext_resource type="PackedScene" uid="uid://oboxhd848jot" path="res://crankedto11/button.tscn" id="4_3hthc"]
@@ -72,6 +73,14 @@ shape = SubResource("RectangleShape2D_xr1gy")
 position = Vector2(564, 556)
 scale = Vector2(19.03125, 3.5937436)
 texture = ExtResource("1_mpej4")
+
+[node name="rack" parent="StaticBody2D" unique_id=661111236 instance=ExtResource("2_6icwo")]
+position = Vector2(936, 568)
+scale = Vector2(4.0897093, 4.0897093)
+
+[node name="rack" parent="StaticBody2D/rack" unique_id=324882033 instance=ExtResource("2_6icwo")]
+position = Vector2(881.96985, 519.8414)
+scale = Vector2(4.0897093, 4.0897093)
 
 [node name="player" parent="." unique_id=642180767 instance=ExtResource("2_mpej4")]
 position = Vector2(536, 322)
