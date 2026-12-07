@@ -1,18 +1,30 @@
 extends CharacterBody2D
 
-@export var gratiy = 5
+#region variables
+
+@export var gratiy = 8
 @export var speed : int = 150
-@export var jump_force = 200
+@export var jump_force = 300
 @export var crank_regen_speed : float = 1.0
 var is_cranked: bool = false
 var crank_time = 11
 var is_dead : bool = false
+var crankable : bool = false
+
+#endregion variables
+
+func _ready() -> void:
+	$Camera2D/indicator.hide()
 
 func _physics_process(delta: float):
 	
 	
 	if Input.is_action_just_pressed("suicide"):
 		is_dead = true
+		await get_tree().create_timer(1.0).timeout
+		get_tree().reload_current_scene()
+	
+	
 	
 	if !is_dead:
 	#region movement code
@@ -38,42 +50,45 @@ func _physics_process(delta: float):
 		if !is_on_floor():
 			velocity.y += gratiy
 			velocity.x = 0
+		await get_tree().create_timer(1.0).timeout
+		get_tree().reload_current_scene()
 	
 	
 	#region cranking code
 	
-	if is_cranked:
-		crank_time -= delta
+	if crankable:
+		$Camera2D/indicator.show()
+		if is_cranked:
+			crank_time -= delta
+			
+		else:
+			crank_time += crank_regen_speed * delta
 		
-	else:
-		crank_time += crank_regen_speed * delta
+		crank_time = clampf(crank_time, 0.0, 11.0)
+		
+		if crank_time <= 0.0:
+			get_tree().reload_current_scene()
+			return
 	
-	crank_time = clampf(crank_time, 0.0, 11.0)
+		if !is_cranked:
+			if Input.is_action_just_pressed("crank"):
+				is_cranked = true
+				speed = 250
+				jump_force = 400
+				gratiy = 10
+				$Camera2D/indicator/AnimationPlayer.play("readyer cranked")
+				await get_tree().create_timer(1.0).timeout
+		
+		if is_cranked:
+			if Input.is_action_just_pressed("crank"):
+				is_cranked = false
+				speed = 150
+				jump_force = 300
+				gratiy = 8
+				$Camera2D/indicator/AnimationPlayer.play("uncranked")
+				await get_tree().create_timer(1.0).timeout
 	
-	if crank_time <= 0.0:
-		get_tree().reload_current_scene()
-		return
-	
-	
-	
-	if !is_cranked:
-		if Input.is_action_just_pressed("crank"):
-			is_cranked = true
-			speed = 250
-			jump_force = 399.99987
-			gratiy = 10
-			$Camera2D/indicator/AnimationPlayer.play("readyer cranked")
-			await get_tree().create_timer(1.0).timeout
-	
-	if is_cranked:
-		if Input.is_action_just_pressed("crank"):
-			is_cranked = false
-			speed = 150
-			jump_force = 200
-			gratiy = 5
-			$Camera2D/indicator/AnimationPlayer.play("uncranked")
-			await get_tree().create_timer(1.0).timeout
- 	 #endregion
+	 #endregion
 	
 	
 	move_and_slide()

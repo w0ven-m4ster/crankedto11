@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://bx5df2rcknvqy"]
+
+[ext_resource type="Script" uid="uid://dpkum2s2d2iws" path="res://crankedto11/scipts/popcorn.gd" id="1_8c81t"]
+[ext_resource type="Texture2D" uid="uid://dau6h3dv5vy7b" path="res://crankedto11/sprites/popcorn.png" id="2_4qpig"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4h70"]
+size = Vector2(10, 10)
+
+[sub_resource type="Animation" id="Animation_qnmq1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_6trae"]
+resource_name = "kernel"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_wurrm"]
+resource_name = "popcorn"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3jmmh"]
+_data = {
+&"RESET": SubResource("Animation_qnmq1"),
+&"kernel": SubResource("Animation_6trae"),
+&"popcorn": SubResource("Animation_wurrm")
+}
+
+[node name="popcorn" type="Node2D" unique_id=1777759783]
+script = ExtResource("1_8c81t")
+
+[node name="popcornarea" type="Area2D" parent="." unique_id=398071021]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="popcornarea" unique_id=554174671]
+shape = SubResource("RectangleShape2D_u4h70")
+
+[node name="Sprite2D" type="Sprite2D" parent="popcornarea" unique_id=873271086]
+scale = Vector2(0.15601592, 0.15568338)
+texture = ExtResource("2_4qpig")
+hframes = 4
+frame = 1
+
+[node name="popanim" type="AnimationPlayer" parent="popcornarea/Sprite2D" unique_id=1425080617]
+libraries/ = SubResource("AnimationLibrary_3jmmh")
+
+[connection signal="body_entered" from="popcornarea" to="." method="_on_popcornarea_body_entered"]

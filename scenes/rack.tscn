@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://okc7xrrj4jw"]
 
-[ext_resource type="Script" uid="uid://bl0cj6u62eyl5" path="res://crankedto11/scipts/rack.gd" id="1_ek5cq"]
-[ext_resource type="Texture2D" uid="uid://cbyo8mdfn57mt" path="res://crankedto11/sprites/temp.png" id="2_ek5cq"]
+[ext_resource type="Script" uid="uid://bl0cj6u62eyl5" path="res://crankedto11/scipts/rack.gd" id="1_6s0lv"]
+[ext_resource type="Texture2D" uid="uid://cbyo8mdfn57mt" path="res://crankedto11/sprites/temp.png" id="2_q2pkl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(32.56225, 16.69859)
@@ -11,7 +11,7 @@ size = Vector2(31.72732, 15.86366)
 
 [node name="rack" type="Node2D" unique_id=661111236]
 scale = Vector2(2.395412, 2.395412)
-script = ExtResource("1_ek5cq")
+script = ExtResource("1_6s0lv")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=767178502]
 
@@ -21,7 +21,7 @@ script = ExtResource("1_ek5cq")
 shape = SubResource("RectangleShape2D_xr1gy")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D/rackarea" unique_id=383500576]
-texture = ExtResource("2_ek5cq")
+texture = ExtResource("2_q2pkl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=101834282]
 shape = SubResource("RectangleShape2D_254am")

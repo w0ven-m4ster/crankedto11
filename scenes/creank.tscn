@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://12fci6qy36oy"]
+
+[ext_resource type="Script" uid="uid://fos4sebx6rtm" path="res://crankedto11/scipts/creank.gd" id="1_p4j24"]
+[ext_resource type="Texture2D" uid="uid://bgjrdg00b7v7o" path="res://crankedto11/sprites/creank.png" id="1_s2f7m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_254am"]
+radius = 11.0
+
+[node name="creank" type="Node2D" unique_id=932732546]
+script = ExtResource("1_p4j24")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2054065779]
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=698728383]
+scale = Vector2(0.34479606, 0.3361076)
+texture = ExtResource("1_s2f7m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=602538708]
+shape = SubResource("CircleShape2D_254am")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
