@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/sprites/dash_ready.png" id="4_17xr1"]
 [ext_resource type="PackedScene" uid="uid://12fci6qy36oy" path="res://crankedto11/scenes/creank.tscn" id="4_xwt58"]
 [ext_resource type="PackedScene" uid="uid://bx5df2rcknvqy" path="res://crankedto11/scenes/popcorn.tscn" id="6_rx6te"]
+[ext_resource type="PackedScene" uid="uid://benid3cq43w2n" path="res://crankedto11/scenes/lettuce.tscn" id="7_pxs8g"]
 
 [sub_resource type="Animation" id="Animation_3hthc"]
 length = 0.001
@@ -233,3 +234,7 @@ texture = ExtResource("1_17yvd")
 [node name="popcorn" parent="." unique_id=1777759783 instance=ExtResource("6_rx6te")]
 position = Vector2(-91, 456)
 scale = Vector2(3.8200428, 3.8200428)
+
+[node name="lettuce" parent="." unique_id=337106064 instance=ExtResource("7_pxs8g")]
+position = Vector2(-196, 214)
+scale = Vector2(0.5839233, 0.5839233)

@@ -10,6 +10,7 @@ var is_cranked: bool = false
 var crank_time = 11
 var is_dead : bool = false
 var crankable : bool = false
+var can_glide: bool = false
 
 #endregion variables
 
@@ -25,7 +26,7 @@ func _physics_process(delta: float):
 		get_tree().reload_current_scene()
 	
 	
-	
+ 	
 	if !is_dead:
 	#region movement code
 		
@@ -40,16 +41,16 @@ func _physics_process(delta: float):
 		velocity.x = direction * speed
 		
 		if !is_on_floor():
+			velocity.y += gratiy
+
+		if is_on_floor():
+			if Input.is_action_just_pressed("jump"):
+				velocity.y = -jump_force
+		
+		if !is_on_floor():
 			if Input.is_action_pressed("glide"):
-				velocity.y += 2
-				if velocity.y < 0:
-					velocity.y = 0
-			else:
-				velocity.y += gratiy
-		elif Input.is_action_just_pressed("jump"):
-			velocity.y = -jump_force
-			
-			
+				if can_glide:
+					velocity.y = 80
 	
 	#endregion movement code
 	
