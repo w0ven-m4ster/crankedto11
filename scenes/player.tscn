@@ -1,20 +1,49 @@
 [gd_scene format=3 uid="uid://cmvnbrdl7yxa3"]
 
 [ext_resource type="Script" uid="uid://c3qcui5c8p5vq" path="res://crankedto11/scipts/plary.gd" id="1_xwfep"]
+[ext_resource type="Texture2D" uid="uid://dh0bhpviny3e0" path="res://crankedto11/sprites/guytexturedIMG.png" id="2_4ngvm"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_xr1gy"]
-radius = 33.37664
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3kcmu"]
+radius = 26.0
+height = 64.0
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_xr1gy"]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4ngvm"]
+radius = 16.0
+height = 64.36211
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4pau5"]
+size = Vector2(20, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ngvm"]
+size = Vector2(20, 17.5)
 
 [node name="player" type="CharacterBody2D" unique_id=642180767 groups=["player"]]
 script = ExtResource("1_xwfep")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1391799609]
-shape = SubResource("CircleShape2D_xr1gy")
+[node name="bodyhitbox" type="CollisionShape2D" parent="." unique_id=1391799609]
+position = Vector2(-1, -4)
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_3kcmu")
 debug_color = Color(0.6598722, 0.51514983, 0, 0.41960785)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1149492283]
-rotation = 0.7853982
-scale = Vector2(47.05815, 47.05815)
-texture = SubResource("PlaceholderTexture2D_xr1gy")
+[node name="addedbodyhitbox" type="CollisionShape2D" parent="bodyhitbox" unique_id=134009715]
+position = Vector2(2.000002, -3.8146973e-06)
+rotation = -0.4132707
+shape = SubResource("CapsuleShape2D_4ngvm")
+debug_color = Color(0.41158524, 0.5417572, 0.7272489, 0.41960785)
+
+[node name="left leg" type="CollisionShape2D" parent="bodyhitbox" unique_id=1605741557]
+position = Vector2(-15.999999, -13.500001)
+shape = SubResource("RectangleShape2D_4pau5")
+debug_color = Color(0.6385327, 0.1133435, 0.33524972, 0.5058824)
+
+[node name="right leg" type="CollisionShape2D" parent="bodyhitbox" unique_id=1670459794]
+position = Vector2(-16, 10.999999)
+shape = SubResource("RectangleShape2D_4ngvm")
+debug_color = Color(0.6385327, 0.1133435, 0.33524972, 0.5058824)
+
+[node name="Sprite2D" type="Sprite2D" parent="bodyhitbox" unique_id=1149492283]
+position = Vector2(-4, 0.9999998)
+rotation = 1.5707964
+scale = Vector2(0.115565106, 0.115565106)
+texture = ExtResource("2_4ngvm")

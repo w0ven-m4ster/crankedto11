@@ -11,6 +11,7 @@ var crank_time = 11
 var is_dead : bool = false
 var crankable : bool = false
 var can_glide: bool = false
+var facing = 1.0
 
 #endregion variables
 
@@ -26,7 +27,6 @@ func _physics_process(delta: float):
 		get_tree().reload_current_scene()
 	
 	
- 	
 	if !is_dead:
 	#region movement code
 		
@@ -34,10 +34,13 @@ func _physics_process(delta: float):
 		
 		if Input.is_action_pressed("left"):
 			direction -= 1
+			facing = -1.0
 		
 		if Input.is_action_pressed("right"):
 			direction += 1
+			facing = 1.0
 		
+		$bodyhitbox.scale.y = facing
 		velocity.x = direction * speed
 		
 		if !is_on_floor():
