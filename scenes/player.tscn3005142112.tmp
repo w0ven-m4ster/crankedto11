@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://cmvnbrdl7yxa3"]
+
+[ext_resource type="Script" uid="uid://c3qcui5c8p5vq" path="res://crankedto11/scipts/plary.gd" id="1_xwfep"]
+[ext_resource type="Texture2D" uid="uid://crk0p6ht3vvcm" path="res://crankedto11/sprites/spritesheet (3).png" id="2_4ngvm"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3kcmu"]
+radius = 21.0
+height = 64.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4ngvm"]
+radius = 16.0
+height = 49.356285
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4pau5"]
+size = Vector2(10.000001, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ngvm"]
+size = Vector2(7.9999986, 17.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40l5a"]
+size = Vector2(20, 5.75)
+
+[sub_resource type="Animation" id="Animation_4pau5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_40l5a"]
+resource_name = "flying"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_yyxu7"]
+resource_name = "walk"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2mbav"]
+_data = {
+&"RESET": SubResource("Animation_4pau5"),
+&"flying": SubResource("Animation_40l5a"),
+&"walk": SubResource("Animation_yyxu7")
+}
+
+[node name="player" type="CharacterBody2D" unique_id=642180767 groups=["player"]]
+script = ExtResource("1_xwfep")
+
+[node name="bodyhitbox" type="CollisionShape2D" parent="." unique_id=1391799609]
+position = Vector2(-1, -4)
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_3kcmu")
+debug_color = Color(0.6598722, 0.51514983, 0, 0.41960785)
+
+[node name="addedbodyhitbox" type="CollisionShape2D" parent="bodyhitbox" unique_id=134009715]
+position = Vector2(3.5762787e-07, -8)
+rotation = -0.4132707
+shape = SubResource("CapsuleShape2D_4ngvm")
+debug_color = Color(0.41158524, 0.5417572, 0.7272489, 0.41960785)
+
+[node name="addedbodyhitbox2" type="CollisionShape2D" parent="bodyhitbox" unique_id=2056352291]
+position = Vector2(0.99999994, 6)
+rotation = -0.4132707
+shape = SubResource("CapsuleShape2D_4ngvm")
+debug_color = Color(0.8587964, 0.8037168, 0.7964473, 0.41960785)
+
+[node name="left leg" type="CollisionShape2D" parent="bodyhitbox" unique_id=1605741557]
+position = Vector2(-21, -13.500001)
+shape = SubResource("RectangleShape2D_4pau5")
+debug_color = Color(0.6385327, 0.1133435, 0.33524972, 0.5058824)
+
+[node name="right leg" type="CollisionShape2D" parent="bodyhitbox" unique_id=1670459794]
+position = Vector2(-22, 10.999999)
+shape = SubResource("RectangleShape2D_4ngvm")
+debug_color = Color(0.6385327, 0.1133435, 0.33524972, 0.5058824)
+
+[node name="body" type="CollisionShape2D" parent="bodyhitbox" unique_id=691624767]
+position = Vector2(-2.000001, 26.875)
+shape = SubResource("RectangleShape2D_40l5a")
+debug_color = Color(0, 0, 0, 0.5058824)
+
+[node name="Sprite2D" type="Sprite2D" parent="bodyhitbox" unique_id=1149492283]
+position = Vector2(-1, 0.99999994)
+rotation = 1.5707964
+scale = Vector2(0.115565106, 0.115565106)
+texture = ExtResource("2_4ngvm")
+hframes = 4
+
+[node name="playeanim" type="AnimationPlayer" parent="bodyhitbox/Sprite2D" unique_id=1506268567]
+libraries/ = SubResource("AnimationLibrary_2mbav")
