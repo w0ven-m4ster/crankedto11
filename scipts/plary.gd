@@ -17,6 +17,7 @@ var facing = 1.0
 
 func _ready() -> void:
 	$Camera2D/indicator.hide()
+	
 
 func _physics_process(delta: float):
 	

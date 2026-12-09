@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/scenes/player.tscn" id="3_xwt58"]
 [ext_resource type="Texture2D" uid="uid://qos6062pccqg" path="res://crankedto11/sprites/dash_ready.png" id="4_17xr1"]
 [ext_resource type="PackedScene" uid="uid://12fci6qy36oy" path="res://crankedto11/scenes/creank.tscn" id="4_xwt58"]
+[ext_resource type="Texture2D" uid="uid://5ruba3tl51k4" path="res://crankedto11/sprites/oven.png" id="6_qt12v"]
 [ext_resource type="PackedScene" uid="uid://bx5df2rcknvqy" path="res://crankedto11/scenes/popcorn.tscn" id="6_rx6te"]
 [ext_resource type="PackedScene" uid="uid://benid3cq43w2n" path="res://crankedto11/scenes/lettuce.tscn" id="7_pxs8g"]
 
@@ -225,11 +226,11 @@ position = Vector2(0.5, -0.2500515)
 scale = Vector2(19.03125, 3.5937436)
 texture = ExtResource("1_17yvd")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1872738367]
+[node name="full oven" type="Sprite2D" parent="." unique_id=1872738367]
 visible = false
-position = Vector2(-1308.9999, -893.99994)
-scale = Vector2(165.0352, -203.84392)
-texture = ExtResource("1_17yvd")
+position = Vector2(-984, -655.00006)
+scale = Vector2(13.033266, 13.033266)
+texture = ExtResource("6_qt12v")
 
 [node name="popcorn" parent="." unique_id=1777759783 instance=ExtResource("6_rx6te")]
 position = Vector2(-91, 456)
