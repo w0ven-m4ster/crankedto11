@@ -62,9 +62,10 @@ func _physics_process(delta: float):
 			if Input.is_action_pressed("glide"):
 				if can_glide:
 					velocity.y = 80
-					is_gliding = true
 					if is_on_floor():
 						is_gliding = false
+					else:
+						is_gliding = true
 	
 	
 	#endregion movement code
