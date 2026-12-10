@@ -17,7 +17,6 @@ var is_gliding = false
 #endregion variables
 
 func _ready() -> void:
-	$Camera2D/indicator.hide()
 	$bodyhitbox/Sprite2D/playeanim.play("walk")
 
 func _physics_process(delta: float):
@@ -81,7 +80,6 @@ func _physics_process(delta: float):
 	#region cranking code
 	
 	if crankable:
-		$Camera2D/indicator.show()
 		if is_cranked:
 			crank_time -= delta
 			
@@ -100,7 +98,6 @@ func _physics_process(delta: float):
 				speed = 250
 				jump_force = 400
 				gratiy = 10
-				$Camera2D/indicator/AnimationPlayer.play("readyer cranked")
 				await get_tree().create_timer(1.0).timeout
 		
 		if is_cranked:
@@ -109,7 +106,6 @@ func _physics_process(delta: float):
 				speed = 150
 				jump_force = 300
 				gratiy = 8
-				$Camera2D/indicator/AnimationPlayer.play("uncranked")
 				await get_tree().create_timer(1.0).timeout
 	
 	 #endregion

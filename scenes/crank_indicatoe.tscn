@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d2wfnw56eks3v"]
 
 [ext_resource type="Texture2D" uid="uid://bwq802skyral8" path="res://crankedto11/sprites/spritesheet (5).png" id="1_kf64r"]
+[ext_resource type="Script" uid="uid://bl0fgs07ij2va" path="res://crankedto11/scenes/crank_indicatoe.gd" id="2_kwarh"]
 
 [sub_resource type="Animation" id="Animation_y3fja"]
 resource_name = "10s"
@@ -181,13 +182,25 @@ tracks/0/keys = {
 "update": 1,
 "values": [0]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("crank_indicato:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [11]
+}
 
 [sub_resource type="Animation" id="Animation_6icwo"]
 resource_name = "readyer cranked"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:frame")
+tracks/0/path = NodePath("crank_indicato:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -202,7 +215,7 @@ resource_name = "uncranked"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:frame")
+tracks/0/path = NodePath("crank_indicato:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -230,10 +243,15 @@ _data = {
 &"uncranked": SubResource("Animation_4mgr8")
 }
 
-[node name="crank_indicatoe" type="Sprite2D" unique_id=1245678442]
+[node name="crank_indicatoe" type="Node2D" unique_id=1935992933]
+script = ExtResource("2_kwarh")
+
+[node name="crank_indicato" type="Sprite2D" parent="." unique_id=424962322]
 texture = ExtResource("1_kf64r")
 hframes = 4
 vframes = 4
+frame = 11
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=964143005]
+[node name="crankanim" type="AnimationPlayer" parent="crank_indicato" unique_id=964143005]
+root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_kwarh")
