@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://d2wfnw56eks3v"]
 
-[ext_resource type="Texture2D" uid="uid://bwq802skyral8" path="res://crankedto11/sprites/spritesheet (5).png" id="1_kf64r"]
-[ext_resource type="Script" uid="uid://bl0fgs07ij2va" path="res://crankedto11/scenes/crank_indicatoe.gd" id="2_kwarh"]
+[ext_resource type="Script" uid="uid://bwrx8cyob4k66" path="res://crankedto11/scipts/crank_indicatoe.gd" id="2_kwarh"]
+[ext_resource type="Texture2D" uid="uid://bhs1pe4kaohe" path="res://crankedto11/sprites/crankss.png" id="2_t741s"]
 
-[sub_resource type="Animation" id="Animation_y3fja"]
+[sub_resource type="Animation" id="Animation_viqep"]
 resource_name = "10s"
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -15,11 +15,191 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [1]
+"values": [12]
 }
 
-[sub_resource type="Animation" id="Animation_54kb3"]
+[sub_resource type="Animation" id="Animation_btpy5"]
 resource_name = "1s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [21]
+}
+
+[sub_resource type="Animation" id="Animation_yh1hs"]
+resource_name = "2s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [20]
+}
+
+[sub_resource type="Animation" id="Animation_kaqoj"]
+resource_name = "3s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [19]
+}
+
+[sub_resource type="Animation" id="Animation_1ogep"]
+resource_name = "4s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [18]
+}
+
+[sub_resource type="Animation" id="Animation_lk64l"]
+resource_name = "5s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [17]
+}
+
+[sub_resource type="Animation" id="Animation_txkx2"]
+resource_name = "6s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [16]
+}
+
+[sub_resource type="Animation" id="Animation_psvl2"]
+resource_name = "7s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [15]
+}
+
+[sub_resource type="Animation" id="Animation_36hag"]
+resource_name = "8s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [14]
+}
+
+[sub_resource type="Animation" id="Animation_0ugd4"]
+resource_name = "9s"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [13]
+}
+
+[sub_resource type="Animation" id="Animation_p5n42"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [23]
+}
+
+[sub_resource type="Animation" id="Animation_33ykk"]
+resource_name = "cranked"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [22]
+}
+
+[sub_resource type="Animation" id="Animation_8mqv2"]
+resource_name = "fullcrank'"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [11]
+}
+
+[sub_resource type="Animation" id="Animation_nff3f"]
+resource_name = "r1"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -33,8 +213,8 @@ tracks/0/keys = {
 "values": [10]
 }
 
-[sub_resource type="Animation" id="Animation_bhf2f"]
-resource_name = "2s"
+[sub_resource type="Animation" id="Animation_lt4f8"]
+resource_name = "r10"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -42,14 +222,29 @@ tracks/0/path = NodePath(".:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_hjf6p"]
+resource_name = "r2"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [9]
 }
 
-[sub_resource type="Animation" id="Animation_brcv8"]
-resource_name = "3s"
+[sub_resource type="Animation" id="Animation_gdgie"]
+resource_name = "r3"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -63,8 +258,8 @@ tracks/0/keys = {
 "values": [8]
 }
 
-[sub_resource type="Animation" id="Animation_cwb8s"]
-resource_name = "4s"
+[sub_resource type="Animation" id="Animation_j5r72"]
+resource_name = "r4"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -78,8 +273,8 @@ tracks/0/keys = {
 "values": [7]
 }
 
-[sub_resource type="Animation" id="Animation_jy42l"]
-resource_name = "5s"
+[sub_resource type="Animation" id="Animation_njp5o"]
+resource_name = "r5"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -93,8 +288,8 @@ tracks/0/keys = {
 "values": [6]
 }
 
-[sub_resource type="Animation" id="Animation_x1yip"]
-resource_name = "6s"
+[sub_resource type="Animation" id="Animation_3ha37"]
+resource_name = "r6"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -108,8 +303,8 @@ tracks/0/keys = {
 "values": [5]
 }
 
-[sub_resource type="Animation" id="Animation_qq4wu"]
-resource_name = "7s"
+[sub_resource type="Animation" id="Animation_tfcst"]
+resource_name = "r7"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -123,8 +318,8 @@ tracks/0/keys = {
 "values": [4]
 }
 
-[sub_resource type="Animation" id="Animation_yco7k"]
-resource_name = "8s"
+[sub_resource type="Animation" id="Animation_pswar"]
+resource_name = "r8"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -138,8 +333,8 @@ tracks/0/keys = {
 "values": [3]
 }
 
-[sub_resource type="Animation" id="Animation_4ek3p"]
-resource_name = "9s"
+[sub_resource type="Animation" id="Animation_1v2to"]
+resource_name = "r9"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -153,8 +348,8 @@ tracks/0/keys = {
 "values": [2]
 }
 
-[sub_resource type="Animation" id="Animation_hi5rj"]
-resource_name = "FULLCRANK"
+[sub_resource type="Animation" id="Animation_5fgiq"]
+resource_name = "rfullcranked"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -168,90 +363,58 @@ tracks/0/keys = {
 "values": [0]
 }
 
-[sub_resource type="Animation" id="Animation_3hthc"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("crank_indicato:frame")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [11]
-}
-
-[sub_resource type="Animation" id="Animation_6icwo"]
-resource_name = "readyer cranked"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("crank_indicato:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [11]
-}
-
-[sub_resource type="Animation" id="Animation_4mgr8"]
+[sub_resource type="Animation" id="Animation_ix81m"]
 resource_name = "uncranked"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("crank_indicato:frame")
+tracks/0/path = NodePath(".:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [12]
+"values": [23]
 }
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_kwarh"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_215yn"]
 _data = {
-&"10s": SubResource("Animation_y3fja"),
-&"1s": SubResource("Animation_54kb3"),
-&"2s": SubResource("Animation_bhf2f"),
-&"3s": SubResource("Animation_brcv8"),
-&"4s": SubResource("Animation_cwb8s"),
-&"5s": SubResource("Animation_jy42l"),
-&"6s": SubResource("Animation_x1yip"),
-&"7s": SubResource("Animation_qq4wu"),
-&"8s": SubResource("Animation_yco7k"),
-&"9s": SubResource("Animation_4ek3p"),
-&"FULLCRANK": SubResource("Animation_hi5rj"),
-&"RESET": SubResource("Animation_3hthc"),
-&"readyer cranked": SubResource("Animation_6icwo"),
-&"uncranked": SubResource("Animation_4mgr8")
+&"10s": SubResource("Animation_viqep"),
+&"1s": SubResource("Animation_btpy5"),
+&"2s": SubResource("Animation_yh1hs"),
+&"3s": SubResource("Animation_kaqoj"),
+&"4s": SubResource("Animation_1ogep"),
+&"5s": SubResource("Animation_lk64l"),
+&"6s": SubResource("Animation_txkx2"),
+&"7s": SubResource("Animation_psvl2"),
+&"8s": SubResource("Animation_36hag"),
+&"9s": SubResource("Animation_0ugd4"),
+&"RESET": SubResource("Animation_p5n42"),
+&"cranked": SubResource("Animation_33ykk"),
+&"fullcrank\'": SubResource("Animation_8mqv2"),
+&"r1": SubResource("Animation_nff3f"),
+&"r10": SubResource("Animation_lt4f8"),
+&"r2": SubResource("Animation_hjf6p"),
+&"r3": SubResource("Animation_gdgie"),
+&"r4": SubResource("Animation_j5r72"),
+&"r5": SubResource("Animation_njp5o"),
+&"r6": SubResource("Animation_3ha37"),
+&"r7": SubResource("Animation_tfcst"),
+&"r8": SubResource("Animation_pswar"),
+&"r9": SubResource("Animation_1v2to"),
+&"rfullcranked": SubResource("Animation_5fgiq"),
+&"uncranked": SubResource("Animation_ix81m")
 }
 
 [node name="crank_indicatoe" type="Node2D" unique_id=1935992933]
 script = ExtResource("2_kwarh")
 
 [node name="crank_indicato" type="Sprite2D" parent="." unique_id=424962322]
-texture = ExtResource("1_kf64r")
-hframes = 4
+texture = ExtResource("2_t741s")
+hframes = 6
 vframes = 4
-frame = 11
+frame = 23
 
-[node name="crankanim" type="AnimationPlayer" parent="crank_indicato" unique_id=964143005]
-root_node = NodePath("../..")
-libraries/ = SubResource("AnimationLibrary_kwarh")
+[node name="crankanim" type="AnimationPlayer" parent="crank_indicato" unique_id=341549204]
+libraries/ = SubResource("AnimationLibrary_215yn")

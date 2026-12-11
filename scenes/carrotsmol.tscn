@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://baluunnd22wna"]
+
+[ext_resource type="Texture2D" uid="uid://bhsa2y3s0qfxh" path="res://crankedto11/sprites/carrotsmol.png" id="1_2xcpx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
+size = Vector2(546, 293)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pxsfr"]
+size = Vector2(546, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_flwps"]
+size = Vector2(546, 48)
+
+[node name="carrotsmol" type="Node2D" unique_id=1963339723]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1320695944]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1620954959]
+texture = ExtResource("1_2xcpx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1580935855]
+position = Vector2(0, -28.5)
+shape = SubResource("RectangleShape2D_xr1gy")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=557592013]
+position = Vector2(14, -161)
+rotation = -0.03490705
+shape = SubResource("RectangleShape2D_pxsfr")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=2139107356]
+position = Vector2(-4, 121)
+rotation = -0.08431068
+shape = SubResource("RectangleShape2D_flwps")

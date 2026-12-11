@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://x5mb8nmhxjuq"]
+
+[ext_resource type="Texture2D" uid="uid://c3g5tyx3uj0l3" path="res://crankedto11/sprites/carrotlarge.png" id="1_vvahc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
+size = Vector2(346, 530)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vvahc"]
+size = Vector2(346, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nw6y5"]
+size = Vector2(529, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cy24g"]
+size = Vector2(529, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tdooi"]
+size = Vector2(239.5, 57.5)
+
+[node name="carrotlarge" type="Node2D" unique_id=317232947]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=973034700]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1083498837]
+texture = ExtResource("1_vvahc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1764015357]
+position = Vector2(0, -21)
+shape = SubResource("RectangleShape2D_xr1gy")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1705283891]
+position = Vector2(62, -271)
+shape = SubResource("RectangleShape2D_vvahc")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1593744485]
+position = Vector2(220, -20.5)
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_nw6y5")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=876218108]
+position = Vector2(-192.99998, -2.0000038)
+rotation = -1.7348869
+shape = SubResource("RectangleShape2D_cy24g")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=106581917]
+position = Vector2(-204.25, -163.75)
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_tdooi")

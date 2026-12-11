@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://k781w0q1ol51"
-path="res://.godot/imported/crank.png-06c406885e24aee13a0bcca970df1196.ctex"
+uid="uid://bhs1pe4kaohe"
+path="res://.godot/imported/crankss.png-c6728c5fa366f76147bbf847f4b190e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://crankedto11/sprites/crank.png"
-dest_files=["res://.godot/imported/crank.png-06c406885e24aee13a0bcca970df1196.ctex"]
+source_file="res://crankedto11/sprites/crankss.png"
+dest_files=["res://.godot/imported/crankss.png-c6728c5fa366f76147bbf847f4b190e5.ctex"]
 
 [params]
 

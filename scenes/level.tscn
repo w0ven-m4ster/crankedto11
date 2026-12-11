@@ -1,13 +1,14 @@
 [gd_scene format=3 uid="uid://cuyd8wtaig47m"]
 
-[ext_resource type="Texture2D" uid="uid://ohsna3haer68" path="res://crankedto11/sprites/groundtemp.png" id="1_17yvd"]
+[ext_resource type="Texture2D" uid="uid://clnvras7svqy0" path="res://crankedto11/sprites/groundtemp.png" id="1_17yvd"]
 [ext_resource type="PackedScene" uid="uid://okc7xrrj4jw" path="res://crankedto11/scenes/rack.tscn" id="2_17xr1"]
 [ext_resource type="PackedScene" uid="uid://d2wfnw56eks3v" path="res://crankedto11/scenes/crank_indicatoe.tscn" id="3_qt12v"]
 [ext_resource type="PackedScene" uid="uid://cmvnbrdl7yxa3" path="res://crankedto11/scenes/player.tscn" id="3_xwt58"]
 [ext_resource type="PackedScene" uid="uid://12fci6qy36oy" path="res://crankedto11/scenes/creank.tscn" id="4_xwt58"]
-[ext_resource type="Texture2D" uid="uid://5ruba3tl51k4" path="res://crankedto11/sprites/oven.png" id="6_qt12v"]
+[ext_resource type="Texture2D" uid="uid://0xwu6ndocabe" path="res://crankedto11/sprites/oven.png" id="6_qt12v"]
 [ext_resource type="PackedScene" uid="uid://bx5df2rcknvqy" path="res://crankedto11/scenes/popcorn.tscn" id="6_rx6te"]
 [ext_resource type="PackedScene" uid="uid://benid3cq43w2n" path="res://crankedto11/scenes/lettuce.tscn" id="7_pxs8g"]
+[ext_resource type="PackedScene" uid="uid://s6wrp7jajyb1" path="res://crankedto11/scenes/carrot.tscn" id="9_y3fja"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(609, 57)
@@ -29,9 +30,10 @@ position_smoothing_speed = 15.0
 
 [node name="crank_indicatoe" parent="player/Camera2D" unique_id=1245678442 instance=ExtResource("3_qt12v")]
 position = Vector2(-316, -150)
+rotation = 0.0020352618
 
 [node name="creank" parent="." unique_id=932732546 instance=ExtResource("4_xwt58")]
-position = Vector2(848, 106)
+position = Vector2(807, 56)
 scale = Vector2(2.2986417, 2.2986417)
 
 [node name="grounds" type="Node2D" parent="." unique_id=408063825]
@@ -113,19 +115,6 @@ position = Vector2(0.5, -0.2500515)
 scale = Vector2(19.03125, 3.5937436)
 texture = ExtResource("1_17yvd")
 
-[node name="platform7" type="StaticBody2D" parent="grounds" unique_id=745890886]
-position = Vector2(909, 175)
-scale = Vector2(0.43322963, 0.4513339)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="grounds/platform7" unique_id=897385559]
-position = Vector2(-0.5, -0.2500515)
-shape = SubResource("RectangleShape2D_xr1gy")
-
-[node name="Sprite2D" type="Sprite2D" parent="grounds/platform7" unique_id=541716097]
-position = Vector2(0.5, -0.2500515)
-scale = Vector2(19.03125, 3.5937436)
-texture = ExtResource("1_17yvd")
-
 [node name="platform8" type="StaticBody2D" parent="grounds" unique_id=259464094]
 position = Vector2(1148, 228.99997)
 rotation = 0.4128788
@@ -180,3 +169,7 @@ scale = Vector2(3.8200428, 3.8200428)
 [node name="lettuce" parent="." unique_id=337106064 instance=ExtResource("7_pxs8g")]
 position = Vector2(-196, 214)
 scale = Vector2(0.5839233, 0.5839233)
+
+[node name="carrot" parent="." unique_id=1746505413 instance=ExtResource("9_y3fja")]
+position = Vector2(909.9999, 171.99998)
+scale = Vector2(0.18109202, 0.18109202)
