@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kwdfd027d7r"
-path="res://.godot/imported/lettuce_temp.png-7b8612b327663dc2979ad148ddf6bf21.ctex"
+uid="uid://by1c5j3xyfb7r"
+path="res://.godot/imported/lettuce.png-c2aa0ec972154f67aed8cdc7af903fc4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://crankedto11/sprites/lettuce_temp.png"
-dest_files=["res://.godot/imported/lettuce_temp.png-7b8612b327663dc2979ad148ddf6bf21.ctex"]
+source_file="res://crankedto11/sprites/lettuce.png"
+dest_files=["res://.godot/imported/lettuce.png-c2aa0ec972154f67aed8cdc7af903fc4.ctex"]
 
 [params]
 

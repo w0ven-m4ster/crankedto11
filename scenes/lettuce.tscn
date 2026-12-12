@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://benid3cq43w2n"]
 
 [ext_resource type="Script" uid="uid://4sh0527vnhas" path="res://crankedto11/scipts/lettuce.gd" id="1_n1aph"]
-[ext_resource type="Texture2D" uid="uid://kwdfd027d7r" path="res://crankedto11/sprites/lettuce_temp.png" id="2_f3rbp"]
+[ext_resource type="Texture2D" uid="uid://by1c5j3xyfb7r" path="res://crankedto11/sprites/lettuce.png" id="2_n1aph"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1qbr6"]
 size = Vector2(64, 64)
@@ -16,6 +16,8 @@ shape = SubResource("RectangleShape2D_1qbr6")
 debug_color = Color(0.8705738, 0.00049420656, 0.84858036, 0.42)
 
 [node name="Sprite2D" type="Sprite2D" parent="lettucearea" unique_id=959924750]
-texture = ExtResource("2_f3rbp")
+position = Vector2(-2.9999998, -0.99999994)
+scale = Vector2(0.11158646, 0.11158646)
+texture = ExtResource("2_n1aph")
 
 [connection signal="body_entered" from="lettucearea" to="." method="_on_lettucearea_body_entered"]
