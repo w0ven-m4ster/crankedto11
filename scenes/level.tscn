@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://bt5fvpmb3cbv5" path="res://crankedto11/scenes/mushroom.tscn" id="8_cwb8s"]
 [ext_resource type="PackedScene" uid="uid://baluunnd22wna" path="res://crankedto11/scenes/carrotsmol.tscn" id="9_54kb3"]
 [ext_resource type="PackedScene" uid="uid://s6wrp7jajyb1" path="res://crankedto11/scenes/carrot.tscn" id="9_y3fja"]
+[ext_resource type="PackedScene" uid="uid://p3vedh7vwnka" path="res://crankedto11/scenes/tray.tscn" id="14_jy42l"]
+[ext_resource type="PackedScene" uid="uid://x5mb8nmhxjuq" path="res://crankedto11/scenes/carrotlarge.tscn" id="15_x1yip"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(609, 57)
@@ -22,6 +24,16 @@ size = Vector2(609, 57)
 [node name="rack" parent="." unique_id=661111236 instance=ExtResource("2_17xr1")]
 position = Vector2(531, 603)
 scale = Vector2(-548.91846, -2.8091745)
+
+[node name="rack4" parent="." unique_id=1315101071 instance=ExtResource("2_17xr1")]
+position = Vector2(-1317, -845)
+rotation = 1.5707964
+scale = Vector2(16.604992, -1.8080204)
+
+[node name="rack5" parent="." unique_id=1496051363 instance=ExtResource("2_17xr1")]
+position = Vector2(-1153, -1031)
+rotation = 1.5707964
+scale = Vector2(16.604992, -1.8080204)
 
 [node name="rack2" parent="." unique_id=1787668014 instance=ExtResource("2_17xr1")]
 position = Vector2(2068, -90.99999)
@@ -260,8 +272,16 @@ scale = Vector2(0.30244237, 0.30302024)
 position = Vector2(-91, 456)
 scale = Vector2(3.8200428, 3.8200428)
 
+[node name="popcorn5" parent="." unique_id=1399198189 instance=ExtResource("6_rx6te")]
+position = Vector2(-1512, -877)
+scale = Vector2(2.3182912, 2.3182912)
+
 [node name="popcorn3" parent="." unique_id=78438130 instance=ExtResource("6_rx6te")]
 position = Vector2(-866, 106)
+scale = Vector2(3.8200428, 3.8200428)
+
+[node name="popcorn4" parent="." unique_id=991684162 instance=ExtResource("6_rx6te")]
+position = Vector2(-1738, -526)
 scale = Vector2(3.8200428, 3.8200428)
 
 [node name="popcorn2" parent="." unique_id=1921602791 instance=ExtResource("6_rx6te")]
@@ -299,3 +319,23 @@ scale = Vector2(1.5968622, 1.5968622)
 [node name="overheated" type="Sprite2D" parent="player/Camera2D" unique_id=72149820]
 scale = Vector2(0.663148, 0.663148)
 texture = ExtResource("4_cwb8s")
+
+[node name="tray" parent="." unique_id=730919912 instance=ExtResource("14_jy42l")]
+position = Vector2(-1255, -181)
+scale = Vector2(0.10224701, 0.10224701)
+
+[node name="tray4" parent="." unique_id=1095100831 instance=ExtResource("14_jy42l")]
+position = Vector2(-1577.0001, -738.00006)
+scale = Vector2(0.17131798, 0.14012137)
+
+[node name="tray3" parent="." unique_id=1371066510 instance=ExtResource("14_jy42l")]
+position = Vector2(-1755, -497)
+scale = Vector2(0.25538445, 0.25538445)
+
+[node name="tray2" parent="." unique_id=1308409392 instance=ExtResource("14_jy42l")]
+position = Vector2(-1490, -295.99997)
+scale = Vector2(0.2621028, 0.2621028)
+
+[node name="carrotlarge" parent="." unique_id=317232947 instance=ExtResource("15_x1yip")]
+position = Vector2(-1539, -799)
+scale = Vector2(0.21516615, 0.21516615)

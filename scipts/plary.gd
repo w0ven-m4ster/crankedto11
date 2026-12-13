@@ -25,10 +25,8 @@ func _physics_process(delta: float):
 	
 	
 	if Input.is_action_just_pressed("suicide"):
-		is_dead = true
-		await get_tree().create_timer(1.0).timeout
-		get_tree().reload_current_scene()
-	
+		can_glide = true
+		crankable = true
 	
 	if !velocity.x == 0 && !is_cranked:
 		$bodyhitbox/Sprite2D/playeanim.play("walk")
@@ -40,6 +38,8 @@ func _physics_process(delta: float):
 			$bodyhitbox/Sprite2D/playeanim.play("flying")
 	else:
 		$bodyhitbox/Sprite2D/playeanim.play("IDLE")
+		if is_gliding:
+			$bodyhitbox/Sprite2D/playeanim.play("flying")
 	
 	if !is_dead:
 	#region movement code
