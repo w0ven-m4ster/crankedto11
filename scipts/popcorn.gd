@@ -13,3 +13,7 @@ func _on_popcornarea_body_entered(body: Node2D) -> void:
 		body.velocity.y = boost_height
 		await get_tree().create_timer(0.8).timeout
 		hide()
+		await get_tree().create_timer(5).timeout
+		$popcornarea/CollisionShape2D.set_deferred("disabled", false)
+		$popcornarea/Sprite2D/popanim.play("kernel")
+		show()
