@@ -19,6 +19,7 @@ var is_moving = false
 
 func _ready() -> void:
 	$bodyhitbox/Sprite2D/playeanim.play("IDLE")
+	$Camera2D/overheated.hide()
 
 func _physics_process(delta: float):
 	
@@ -29,8 +30,12 @@ func _physics_process(delta: float):
 		get_tree().reload_current_scene()
 	
 	
-	if !velocity.x == 0:
+	if !velocity.x == 0 && !is_cranked:
 		$bodyhitbox/Sprite2D/playeanim.play("walk")
+		if is_gliding:
+			$bodyhitbox/Sprite2D/playeanim.play("flying")
+	elif !velocity.x == 0 && is_cranked:
+		$bodyhitbox/Sprite2D/playeanim.play("running")
 		if is_gliding:
 			$bodyhitbox/Sprite2D/playeanim.play("flying")
 	else:
@@ -82,6 +87,13 @@ func _physics_process(delta: float):
 		
 	
 	#region cranking code
+	
+	if is_cranked:
+		$Camera2D/overheated.show()
+	else:
+		$Camera2D/overheated.hide()
+	
+	
 	
 	if crankable:
 		if is_cranked:

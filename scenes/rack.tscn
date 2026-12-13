@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://okc7xrrj4jw"]
 
-[ext_resource type="Script" uid="uid://bl0cj6u62eyl5" path="res://crankedto11/scipts/rack.gd" id="1_6s0lv"]
-[ext_resource type="Texture2D" uid="uid://cbyo8mdfn57mt" path="res://crankedto11/sprites/temp.png" id="2_q2pkl"]
+[ext_resource type="Script" uid="uid://c5ix7k2w6ulm1" path="res://crankedto11/scipts/rack.gd" id="1_6s0lv"]
+[ext_resource type="Texture2D" uid="uid://dkhpmev2n4cw5" path="res://crankedto11/sprites/rack.png" id="2_6s0lv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
 size = Vector2(32.56225, 16.69859)
@@ -18,12 +18,15 @@ script = ExtResource("1_6s0lv")
 [node name="rackarea" type="Area2D" parent="StaticBody2D" unique_id=1783773670]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/rackarea" unique_id=916502939]
+visible = false
 shape = SubResource("RectangleShape2D_xr1gy")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D/rackarea" unique_id=383500576]
-texture = ExtResource("2_q2pkl")
+scale = Vector2(0.038129095, 0.034788728)
+texture = ExtResource("2_6s0lv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=101834282]
+visible = false
 shape = SubResource("RectangleShape2D_254am")
 debug_color = Color(0.23054576, 0.63812613, 3.85046e-07, 0.41960785)
 
