@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cx0kf824p562k"]
+
+[ext_resource type="Script" uid="uid://cj07gthv6rsbi" path="res://crankedto11/scipts/bread.gd" id="1_btw3k"]
+[ext_resource type="Texture2D" uid="uid://bu8kfendbdgv1" path="res://crankedto11/sprites/bread.png" id="1_x33xh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xr1gy"]
+radius = 35.128338
+
+[node name="bread" type="Node2D" unique_id=80582156]
+script = ExtResource("1_btw3k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=529474431]
+scale = Vector2(0.24469718, 0.24469718)
+texture = ExtResource("1_x33xh")
+
+[node name="breadarea" type="Area2D" parent="." unique_id=1374172652]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="breadarea" unique_id=1706510642]
+position = Vector2(6, -33)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="breadarea" unique_id=1354945108]
+position = Vector2(30, -32)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="breadarea" unique_id=171356209]
+position = Vector2(54, -25)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="breadarea" unique_id=364666281]
+position = Vector2(71, -12)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="breadarea" unique_id=1160660515]
+position = Vector2(81, 2)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="breadarea" unique_id=58697349]
+position = Vector2(84, 15)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="breadarea" unique_id=1965855281]
+position = Vector2(76, 23)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="breadarea" unique_id=338796948]
+position = Vector2(52, 29)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="breadarea" unique_id=1376604942]
+position = Vector2(14, 33)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="breadarea" unique_id=297989032]
+position = Vector2(-25, 34)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="breadarea" unique_id=918105898]
+position = Vector2(-55, 30)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="breadarea" unique_id=1083235831]
+position = Vector2(-77, 26)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="breadarea" unique_id=1370201148]
+position = Vector2(-52, -5)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="breadarea" unique_id=941277762]
+position = Vector2(-29, -21)
+shape = SubResource("CircleShape2D_xr1gy")
+
+[connection signal="body_entered" from="breadarea" to="." method="_on_breadarea_body_entered"]

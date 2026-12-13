@@ -14,14 +14,24 @@ var can_glide: bool = false
 var facing = 1.0
 var is_gliding = false
 var is_moving = false
+var is_winned = false
+
 
 #endregion variables
 
 func _ready() -> void:
 	$bodyhitbox/Sprite2D/playeanim.play("IDLE")
 	$Camera2D/overheated.hide()
+	$Camera2D/win.hide()
 
 func _physics_process(delta: float):
+	
+	if is_winned:
+		$Camera2D/win.show()
+		is_moving = false
+	
+	
+	
 	
 	
 	if Input.is_action_just_pressed("suicide"):

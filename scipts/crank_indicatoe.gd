@@ -9,13 +9,12 @@ func _ready():
 func _physics_process(delta: float):
 	if player.crankable:
 		show()
-
 		if player.is_cranked:
 			var time = roundi(player.crank_time)
 			
 			match time:
 				11:
-					$crank_indicato/crankanim.play("uncranked")
+					$crank_indicato/crankanim.play("cranked")
 				10:
 					$crank_indicato/crankanim.play("2s")
 				9:
@@ -64,3 +63,5 @@ func _physics_process(delta: float):
 				1, 0:
 					$crank_indicato/crankanim.play("rfullcrank")
 					
+	else:
+		hide()

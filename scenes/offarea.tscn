@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bk3nu14tfgocs"]
+
+[ext_resource type="Script" uid="uid://b7vl7rtnik50w" path="res://crankedto11/scipts/offarea.gd" id="1_psxcy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
+size = Vector2(60, 124)
+
+[node name="offarea" type="Node2D" unique_id=1970077239]
+script = ExtResource("1_psxcy")
+
+[node name="ofarearaa" type="Area2D" parent="." unique_id=1701923600]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ofarearaa" unique_id=1373181813]
+position = Vector2(20, -10)
+shape = SubResource("RectangleShape2D_xr1gy")
+
+[connection signal="body_entered" from="ofarearaa" to="." method="_on_ofarearaa_body_entered"]

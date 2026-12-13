@@ -19,16 +19,13 @@ size = Vector2(143.25, 61.5)
 texture = ExtResource("1_cxh7c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=997751482]
-visible = false
 position = Vector2(8.5, 31)
 shape = SubResource("RectangleShape2D_xr1gy")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=496988297]
-visible = false
 position = Vector2(-314.25, -30.5)
 shape = SubResource("RectangleShape2D_d670b")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1159865711]
-visible = false
 position = Vector2(334.625, -34.75)
 shape = SubResource("RectangleShape2D_d5mhu")

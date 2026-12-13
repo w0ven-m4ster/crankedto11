@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://5t2h6brc0fpt"]
+
+[ext_resource type="PackedScene" uid="uid://b6wb8neugr6y0" path="res://crankedto11/scenes/bluecupcake.tscn" id="1_okmpm"]
+[ext_resource type="Texture2D" uid="uid://cqd6wo6v3jv8u" path="res://crankedto11/sprites/pinkcupake.png" id="2_extqv"]
+
+[node name="pinkcupcake" unique_id=889621396 instance=ExtResource("1_okmpm")]
+
+[node name="Sprite2D" parent="StaticBody2D" parent_id_path=PackedInt32Array(469407116) index="0" unique_id=46629539]
+texture = ExtResource("2_extqv")

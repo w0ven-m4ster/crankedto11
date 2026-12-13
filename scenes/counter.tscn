@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://1dinvm1wurjb"]
+
+[ext_resource type="Texture2D" uid="uid://dqkgpyfb6k4v7" path="res://crankedto11/sprites/couinter.png" id="1_wy048"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xr1gy"]
+size = Vector2(156.17401, 87.779305)
+
+[node name="counter" type="Node2D" unique_id=777933619]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=361688917]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1354956572]
+texture = ExtResource("1_wy048")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=953323162]
+scale = Vector2(5.4682593, 5.4682593)
+shape = SubResource("RectangleShape2D_xr1gy")
