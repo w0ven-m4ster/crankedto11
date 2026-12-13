@@ -33,7 +33,6 @@ func _physics_process(delta: float):
 	
 	
 	
-	
 	if Input.is_action_just_pressed("suicide"):
 		can_glide = true
 		crankable = true
