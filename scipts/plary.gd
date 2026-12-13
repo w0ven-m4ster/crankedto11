@@ -31,12 +31,6 @@ func _physics_process(delta: float):
 		is_moving = false
 	
 	
-	
-	
-	if Input.is_action_just_pressed("suicide"):
-		can_glide = true
-		crankable = true
-	
 	if !velocity.x == 0 && !is_cranked:
 		$bodyhitbox/Sprite2D/playeanim.play("walk")
 		if is_gliding:
