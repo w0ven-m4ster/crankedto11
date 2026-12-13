@@ -13,11 +13,12 @@ var crankable : bool = false
 var can_glide: bool = false
 var facing = 1.0
 var is_gliding = false
+var is_moving = false
 
 #endregion variables
 
 func _ready() -> void:
-	$bodyhitbox/Sprite2D/playeanim.play("walk")
+	$bodyhitbox/Sprite2D/playeanim.play("IDLE")
 
 func _physics_process(delta: float):
 	
@@ -27,10 +28,13 @@ func _physics_process(delta: float):
 		await get_tree().create_timer(1.0).timeout
 		get_tree().reload_current_scene()
 	
-	if is_gliding:
-		$bodyhitbox/Sprite2D/playeanim.play("flying")
-	else:
+	
+	if !velocity.x == 0:
 		$bodyhitbox/Sprite2D/playeanim.play("walk")
+		if is_gliding:
+			$bodyhitbox/Sprite2D/playeanim.play("flying")
+	else:
+		$bodyhitbox/Sprite2D/playeanim.play("IDLE")
 	
 	if !is_dead:
 	#region movement code
@@ -41,7 +45,7 @@ func _physics_process(delta: float):
 		if Input.is_action_pressed("left"):
 			direction -= 1
 			facing = -1.0
-		
+
 		if Input.is_action_pressed("right"):
 			direction += 1
 			facing = 1.0
